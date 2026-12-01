@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+evaluate
+scikit-learn
+scipy
+numpy
+pandas
+tqdm
+librosa
+soundfile
+matplotlib
